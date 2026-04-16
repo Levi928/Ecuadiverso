@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etnias del Ecuador - Menú</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px
+        }
+
+        @media(max-width:900px) {
+            .menu {
+                grid-template-columns: 1fr
+            }
+        }
+
+        .item {
+            display: block;
+            text-decoration: none;
+            color: inherit
+        }
+
+        .item .card {
+            transition: transform .08s
+        }
+
+        .item .card:hover {
+            transform: translateY(-1px)
+        }
+
+        .sociales a {
+            display: inline-block;
+            margin: 6px 8px 0 0;
+            text-decoration: none;
+            background: #1f2937;
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="top">
+            <div>
+                <h1>Museo Digital: Etnias del Ecuador</h1>
+                <p class="small">Selecciona una etnia para ver información, imágenes y un video.</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Redes sociales de Ecuadiverso</h2>
+            <div class="sociales">
+                <a href="https://www.youtube.com/@ECUADIVERSO123" target="_blank">YouTube</a>
+                <a href="https://www.instagram.com/ecua.diverso?igsh=ZW84ZTlqZW8xYmI1" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/share/17UJ4MNjPQ/?mibextid=wwXIfr" target="_blank">Facebook</a>
+            </div>
+        </div>
+
+        <div class="menu">
+            <a class="item" href="kichwa.html">
+                <div class="card">
+                    <h2>Kichwa</h2><span class="badge">Sierra / Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="shuar.html">
+                <div class="card">
+                    <h2>Shuar</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="achuar.html">
+                <div class="card">
+                    <h2>Achuar</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="waorani.html">
+                <div class="card">
+                    <h2>Waorani</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="tsachila.html">
+                <div class="card">
+                    <h2>Tsáchila</h2><span class="badge">Santo Domingo</span>
+                </div>
+            </a>
+            <a class="item" href="cofan.html">
+                <div class="card">
+                    <h2>Cofán</h2><span class="badge">Amazonía norte</span>
+                </div>
+            </a>
+            <a class="item" href="siona.html">
+                <div class="card">
+                    <h2>Siona</h2><span class="badge">Amazonía norte</span>
+                </div>
+            </a>
+            <a class="item" href="secoya.html">
+                <div class="card">
+                    <h2>Secoya</h2><span class="badge">Amazonía norte</span>
+                </div>
+            </a>
+            <a class="item" href="shiwiar.html">
+                <div class="card">
+                    <h2>Shiwiar</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="zapara.html">
+                <div class="card">
+                    <h2>Zápara / Sápara</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+
+            <a class="item" href="awa.html">
+                <div class="card">
+                    <h2>Awá</h2><span class="badge">Costa norte / bosque húmedo</span>
+                </div>
+            </a>
+            <a class="item" href="chachi.html">
+                <div class="card">
+                    <h2>Chachi</h2><span class="badge">Costa norte</span>
+                </div>
+            </a>
+            <a class="item" href="epera.html">
+                <div class="card">
+                    <h2>Épera</h2><span class="badge">Costa norte</span>
+                </div>
+            </a>
+            <a class="item" href="andoa.html">
+                <div class="card">
+                    <h2>Andoa</h2><span class="badge">Amazonía</span>
+                </div>
+            </a>
+            <a class="item" href="saraguro.html">
+                <div class="card">
+                    <h2>Saraguro</h2><span class="badge">Sierra sur</span>
+                </div>
+            </a>
+            <a class="item" href="otavalo.html">
+                <div class="card">
+                    <h2>Otavalo</h2>
+                    <span class="badge">Sierra norte</span>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #111;
+    line-height: 1.6
+}
+
+header {
+    background: #1f2937;
+    color: #fff;
+    padding: 18px
+}
+
+header .top {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px
+}
+
+header p {
+    margin: 6px 0 0;
+    color: #d1d5db
+}
+
+main {
+    max-width: 1000px;
+    margin: 14px auto;
+    padding: 0 12px
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #dbe1ea;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .06)
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 12px
+}
+
+@media(max-width:900px) {
+    .grid {
+        grid-template-columns: 1fr
+    }
+}
+
+.btn {
+    display: inline-block;
+    background: #111827;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 10px
+}
+
+.btn:hover {
+    opacity: .92
+}
+
+.badge {
+    display: inline-block;
+    background: #eef2ff;
+    border: 1px solid #dbeafe;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    color: #1e3a8a
+}
+
+ul {
+    margin: 8px 0 0
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    display: block;
+    margin-top: 10px
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px
+}
+
+@media(max-width:700px) {
+    .gallery {
+        grid-template-columns: 1fr 1fr
+    }
+}
+
+iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: 0;
+    border-radius: 12px;
+    margin-top: 10px;
+    background: #000
+}
+
+.small {
+    font-size: 13px;
+    color: #444
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 12px 0
+}
+
+a {
+    color: #0f172a
+}
